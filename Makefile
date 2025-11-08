@@ -1,7 +1,7 @@
-CC = gcc
+CC = emcc
 CFLAGS = -Wall -Wextra -O2 -g
 
-TARGET = soup
+TARGET = soup.js
 
 SRCS = main.c bff.c
 OBJS = $(SRCS:.c=.o)
